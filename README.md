@@ -27,7 +27,7 @@
 
 ### 📫 Connect With Me
 <p align="center">
-  <a href="https://linkedin.com/in/anirudhc" target="_blank">
+  <a href="https://www.linkedin.com/in/anirudh-c-457891226?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Anirudh%20C-blue?style=flat-square&logo=linkedin">
   </a>
 </p>
